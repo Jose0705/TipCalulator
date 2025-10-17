@@ -74,21 +74,22 @@
 
             <HorizontalStackLayout
             HorizontalOptions="Center"
-            Spacing="36">
-                
+            Spacing="40">
+
                 <Button
+                BackgroundColor="Green"
                 Text="Calcular"
                 FontSize="Small"
-                
+                Clicked="Calcular"
                 />
                 <Button
+                BackgroundColor="Green"
                 Text="Limpiar" 
                 FontSize="Small"
-                
+                Clicked="Limpiar"
                 />
-                
-            </HorizontalStackLayout>
 
+            </HorizontalStackLayout>
 
             <Border
             Stroke="LightGray">
