@@ -1,1 +1,1 @@
-Contador manual es una aplicación .NET Maui que cuenta
+Tipcalculator es una aplicacion maui para calcular la propina y costo 
